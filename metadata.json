@@ -1,0 +1,6 @@
+{
+  "name": "Notes REST API",
+  "description": "A complete RESTful Notes API built with Node.js and Express with full CRUD endpoints, middleware validation, and testing suite for DevSynt Rise Week 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
